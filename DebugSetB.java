@@ -38,7 +38,7 @@ public class DebugSetB {
 
         if (grade > 100 || grade < 0) {
             System.out.println("Invalid value.");
-        } else if (grade > 95) {
+        } else if (grade >=95) {
             System.out.println("Your grade is an A.");
         } else if (grade >= 90) {
             System.out.println("Your grade is a B.");
@@ -60,7 +60,7 @@ public class DebugSetB {
 
         for (int i = 1; i <= num; i++) {
             System.out.println(i);
-            sum = i;
+            sum = i + sum;
         }
 
         System.out.println("Total sum: " + sum);
@@ -70,10 +70,10 @@ public class DebugSetB {
         System.out.print("Enter limit: ");
         int limit = scanner.nextInt();
 
-        if (limit >= 0) {
+        if (limit <= 0) {
             System.out.println("Invalid value.");
         } else {
-            for (int i = 0; i < limit; i++) {
+            for (int i = 0; i <= limit; i++) {
                 if (i % 2 == 0) {
                     System.out.println(i + " is Even.");
                 } else {
@@ -83,3 +83,4 @@ public class DebugSetB {
         }
     }
 } 
+
